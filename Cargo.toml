@@ -13,8 +13,6 @@ categories = ["web-programming", "asynchronous"]
 
 [dependencies]
 # Async runtime
-tokio = { version = "1.53", features = ["sync"] }
-async-trait = "0.1"
 
 # GCP authentication
 gcp_auth = { version = "0.12", optional = true }
