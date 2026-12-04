@@ -9,6 +9,8 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-04
+
 ### Changed
 
 - `tokio` is now a dev-dependency only; nothing in the library uses it.
