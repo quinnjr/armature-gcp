@@ -15,7 +15,7 @@ categories = ["web-programming", "asynchronous"]
 # Async runtime
 
 # GCP authentication
-gcp_auth = { version = "0.12", optional = true }
+gcp_auth = { version = "0.13", optional = true }
 
 # Credentials construction for the gRPC-based SDKs (storage/pubsub). This is the
 # exact same google-cloud-auth version those SDKs compile against, so the
